@@ -163,7 +163,6 @@
     servicios: {
       es: {
         'sv-rol':'Fotógrafo de moda · Barcelona',
-        'sv-lead':'Moda, editorial, producto y vídeo. Estudio propio de 200 m² en Poble-Nou. Elige el servicio que necesitas y escríbeme.',
         'sv-label':'Servicios','sv-email':'Email',
         'sv-pie':'Estudio en Poble-Nou, Barcelona · <a href="/estudio">Ver el estudio</a> · <a href="/magazine">Magazine</a>',
         'sv-marcas-t':'Marcas · Fotografía y vídeo','sv-marcas-d':'Campañas, lookbooks y contenido de producto para marcas.',
@@ -176,7 +175,6 @@
       },
       en: {
         'sv-rol':'Fashion photographer · Barcelona',
-        'sv-lead':'Fashion, editorial, product and video. My own 200 m² studio in Poble-Nou. Pick the service you need and write to me.',
         'sv-label':'Services','sv-email':'Email',
         'sv-pie':'Studio in Poble-Nou, Barcelona · <a href="/estudio">See the studio</a> · <a href="/magazine">Magazine</a>',
         'sv-marcas-t':'Brands · Photography and video','sv-marcas-d':'Campaigns, lookbooks and product content for brands.',
