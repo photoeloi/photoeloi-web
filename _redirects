@@ -146,3 +146,6 @@
 
 # --- Articulo retirado (no gusto al cliente, 7 sept 2026) ---
 /magazine-ia-fashion-week-nueva-york-2026   /magazine   301
+
+# --- Atajo para la bio de redes (sustituye al Linktree) ---
+/links    /servicios    301

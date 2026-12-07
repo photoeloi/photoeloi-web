@@ -160,6 +160,34 @@
         'br-cta-desc':'If you are not sure which package fits you best, write to me. I will advise you with no commitment and we will plan the perfect session together.'
       }
     },
+    servicios: {
+      es: {
+        'sv-rol':'Fotógrafo de moda · Barcelona',
+        'sv-lead':'Moda, editorial, producto y vídeo. Estudio propio de 200 m² en Poble-Nou. Elige el servicio que necesitas y escríbeme.',
+        'sv-label':'Servicios','sv-email':'Email',
+        'sv-pie':'Estudio en Poble-Nou, Barcelona · <a href="/estudio">Ver el estudio</a> · <a href="/magazine">Magazine</a>',
+        'sv-marcas-t':'Marcas · Fotografía y vídeo','sv-marcas-d':'Campañas, lookbooks y contenido de producto para marcas.',
+        'sv-books-t':'Reserva tu book','sv-books-d':'Books personales, marca personal y retrato corporativo, con precios cerrados.',
+        'sv-ecommerce-t':'Ecommerce · Inteligencia artificial','sv-ecommerce-d':'Catálogo de producto con modelos virtuales y ambientes generados con IA.',
+        'sv-interior-t':'Fotografía de interiorismo','sv-interior-d':'Hoteles, restaurantes y espacios residenciales y comerciales.',
+        'sv-eventos-t':'Eventos · Fotografía y vídeo','sv-eventos-d':'Ferias, congresos y presentaciones, con entrega rápida para prensa y redes.',
+        'sv-corp-t':'Corporativo · Fotografía y vídeo','sv-corp-d':'Retratos de equipo, instalaciones y contenido de empresa.',
+        'sv-bodas-t':'Reportajes de boda','sv-bodas-d':'Fotografía y vídeo de boda con mirada editorial y natural.'
+      },
+      en: {
+        'sv-rol':'Fashion photographer · Barcelona',
+        'sv-lead':'Fashion, editorial, product and video. My own 200 m² studio in Poble-Nou. Pick the service you need and write to me.',
+        'sv-label':'Services','sv-email':'Email',
+        'sv-pie':'Studio in Poble-Nou, Barcelona · <a href="/estudio">See the studio</a> · <a href="/magazine">Magazine</a>',
+        'sv-marcas-t':'Brands · Photography and video','sv-marcas-d':'Campaigns, lookbooks and product content for brands.',
+        'sv-books-t':'Book your session','sv-books-d':'Personal books, personal branding and corporate portraits, at fixed prices.',
+        'sv-ecommerce-t':'Ecommerce · Artificial intelligence','sv-ecommerce-d':'Product catalogues with virtual models and AI-generated settings.',
+        'sv-interior-t':'Interior photography','sv-interior-d':'Hotels, restaurants and residential or commercial spaces.',
+        'sv-eventos-t':'Events · Photography and video','sv-eventos-d':'Trade fairs, conferences and launches, delivered fast for press and social.',
+        'sv-corp-t':'Corporate · Photography and video','sv-corp-d':'Team portraits, facilities and company content.',
+        'sv-bodas-t':'Wedding reportage','sv-bodas-d':'Wedding photography and video with an editorial, natural eye.'
+      }
+    },
     estudio: {
       es: {
         'est-space-label':'El espacio',
